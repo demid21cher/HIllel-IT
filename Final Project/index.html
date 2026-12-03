@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+      @theme {
+        --color-blue-default: #1a7df0;
+        --color-yellow-default: #ffe711;
+        --color-blue-hover: #005bc5;
+        --color-yellow-hover: #f9d100;
+      }
+      @layer base {
+        .btn {
+          @apply w-[400px] rounded-[100px] lg:w-[350px] h-[58px];
+        }
+      }
+    </style>
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <header class="hidden md:px-6 py-6">
+      <nav class="hidden md:grid grid-rows-1 grid-cols-2 p-2">
+        <div class="flex flex-row gap-x-[25px] items-center">
+          <img src="img/Frame.png" alt="Logotip" />
+          <img class="icon" src="svg/whats_up.svg" alt="whats_up" />
+          <img class="icon" src="svg/facebook.svg" alt="facebook" />
+          <img class="icon" src="svg/insta.svg" alt="instagram" />
+          <img class="icon" src="svg/telegram.svg" alt="telegram" />
+          <img class="icon" src="svg/youtube.svg" alt="youtube" />
+        </div>
+        <div
+          class="hidden md:flex flex-row justify-evenly items-center text-[18px]"
+        >
+          <div class="flex">
+            <img class="icon" src="svg/phone.svg" alt="phone" />
+            <p>+34 641 35 22 51</p>
+          </div>
+          <div class="flex">
+            <img class="icon" src="svg/location.svg" alt="location" />
+            <p>Carrer de Béjar, 38, Barcelona</p>
+          </div>
+          <p class="flex">
+            UKR
+            <img class="icon" src="svg/arrow.svg" />
+          </p>
+        </div>
+      </nav>
+      <hr class="hidden md:block" />
+      <nav
+        class="hidden md:flex flex-row justify-center items-center gap-x-[30px] py-2 text-[20px] pb-[110px]"
+      >
+        <div class="flex flex-row">
+          <a>Наші напрямки</a>
+          <img src="svg/arrow.svg" />
+        </div>
+        <a>Наші партнери</a>
+        <a>Звіти</a>
+        <a>Новини</a>
+        <a>Контакти</a>
+      </nav>
+    </header>
+    <section
+      class="px-[20px] py-[32px] md:pb-[110px] md:flex flex-col items-center gap-y-[20px] font-[Raleway]"
+    >
+      <h1 class="text-[38px] text-center md:text-[65px]">
+        Українська Асоціація «Джерело»
+      </h1>
+      <p
+        class="text-[16px] max-w-[400px] md:max-w-[460px] lg:max-w-[535px] text-center lg:text-[20px]"
+      >
+        Розвиток та підтримка української діаспори в Каталонії, Іспанії з 2012
+        року
+      </p>
+      <div
+        class="flex flex-col md:flex-row gap-y-[20px] md:gap-x-[30px] justify-center items-center"
+      >
+        <button class="btn bg-blue-default text-white">Зв'затися</button>
+        <button class="btn bg-yellow-default">Підтримка</button>
+      </div>
+    </section>
+    <img
+      class="border-t-4 border-b-4 border-blue-default border-b-yellow-default"
+      src="img/ticker.png"
+    />
+    <main class="p-[80px] flex flex-col gap-y-[100px]">
+      <section
+        class="flex flex-col justify-center items-center gap-y-[20px] font-[Raleway]"
+      >
+        <h2 class="text-[28px] md:text-[42px]">Хто ми та що робимо</h2>
+        <section
+          class="flex flex-col md:grid grid-cols-2 justify-center gap-x-[20px]"
+        >
+          <div
+            class="text-[24px] md:grid grid-rows-2 items-center md:text-[30px] font-bold gap-x-[30px]"
+          >
+            <p>
+              Наша мета: сформувати позитивний імідж України як сучасної та
+              привабливої європейської країни.
+            </p>
+            <p>
+              Наша місія: розвиток української діаспори в Іспанії задля
+              зміцнення міжнародних зв'язків України та Іспанії.
+            </p>
+          </div>
+          <div class="grid grid-rows-3 text-[18px] items-center font-[Raleway]">
+            <p>
+              Ольга Дзюбан заснувала Асоціацію «Джерело» у 2012 році задля
+              допомоги українцям.
+            </p>
+            <p>
+              Українці, які опиняються в Іспанії та хочуть залишитись у цій
+              країні, інтегруватись, мають великі потреби у юридичних
+              консультаціях, психологічній підтримці, спілкуванні, теплій
+              дружній атмосфері. Все це дає землякам «Джерело».
+            </p>
+            <p>
+              Друга по значенню ціль — показати культуру України, ділитись
+              традиціями, створювати освітні та культурні проєкти, які роблять
+              життя людей насиченим, цікавим та щасливим.
+            </p>
+          </div>
+        </section>
+      </section>
+      <section class="grid grid-cols-2 gap-x-[20px]">
+        <div
+          class="flex flex-col bg-[#1A7DF0] rounded-[30px] p-[56px] gap-y-[30px] text-white font-[Raleway]"
+        >
+          <h2 class="text-[42px] font-[Raleway]">
+            Основними цілями діяльності Асоціації є:
+          </h2>
+          <ul
+            class="list-disc list-inside flex flex-col gap-y-[15px] text-[20px] font-normal"
+          >
+            <li class="dot-yellow">
+              Розвиток українських освітніх, культурних, соціальних та
+              екологічних проєктів
+            </li>
+            <li class="dot-yellow">
+              Організація заходів, спрямованих на обмін та взаємозбагачення
+              українців з представниками інших культур
+            </li>
+            <li class="dot-yellow">
+              Збереження українських культурних традицій
+            </li>
+            <li class="dot-yellow">Соціальна адаптація українців в Іспанії</li>
+            <li class="dot-yellow">
+              Промоція українських виробників та представників креативних
+              індустрій
+            </li>
+            <li class="dot-yellow">
+              Розвиток інституту волонтерства в Каталонії
+            </li>
+            <li class="dot-yellow">
+              Збір гуманітарної допомоги для України та допомога українським
+              біженцям. (з початку війни в Україні робота у цьому напрямку стала
+              інтенсивнішою)
+            </li>
+          </ul>
+        </div>
+        <div class="grid grig-row-2 gap-y-[20px]">
+          <div class="grid grid-cols-2 gap-x-[20px]">
+            <img
+              class="w-full h-full object-cover rounded-[20px]"
+              src="img/image 11.png"
+              alt=""
+            />
+            <img
+              class="w-full h-full object-cover rounded-[20px]"
+              src="img/Rectangle 34.png"
+              alt=""
+            />
+          </div>
+          <img
+            class="w-full h-full object-cover rounded-[20px]"
+            src="img/2130605972.png"
+            alt=""
+          />
+        </div>
+      </section>
+      <section class="flex flex-col gap-y-[60px]">
+        <section class="grid grid-cols-2 grid-row-2 gap-y-[30px] gap-x-[20px]">
+          <h2 class="col-span-2 text-center font-[Raleway] text-[42px]">
+            Асоціація «Джерело» у цифрах
+          </h2>
+          <p class="text-[18px] font-[Raleway]">
+            Станом на 01.09.2022 Гуманітарним Центром Асоціації надано допомогу
+            понад 1 тисячі українських сімей, які тимчасово переміщені в Іспанію
+            внаслідок війни в Україні. Також Центром видано 1593 продуктових
+            наборів. Асоціацією організовані курси іспанської мови, які
+            регулярно відвідує 70 українських біженців. З жовтня заплановано
+            відкриття курсів з вивчення іспанської мови для абітурієнтів, що
+            вступатимуть до іспанських вишів.
+          </p>
+          <p class="self-center text-[30px] font-bold font-[Raleway]">
+            Щодня послугами Гуманітарного центру Асоціації користуються
+            всередньому 50 сімей
+          </p>
+        </section>
+        <section
+          class="max-w-[1200px] mx-auto grid grid-cols-3 gap-y-[60px] gap-x-[100px] font-[Raleway]"
+        >
+          <div class="w-full max-w-[260px]">
+            <h2 class="text-[42px] leading-none">10 років</h2>
+            <p class="text-[18px] leading-[1.3] mt-[8px]">
+              активної роботи в Іспанії
+            </p>
+          </div>
+
+          <div class="w-full max-w-[260px]">
+            <h2 class="text-[42px] leading-none">70+</h2>
+            <p class="text-[18px] leading-[1.3] mt-[8px]">культурних подій</p>
+          </div>
+
+          <div class="w-full max-w-[260px]">
+            <h2 class="text-[42px] leading-none">понад 150 тонн</h2>
+            <p class="text-[18px] leading-[1.3] mt-[8px]">
+              зібраної гуманітарної допомоги для України
+            </p>
+          </div>
+
+          <div class="w-full max-w-[260px]">
+            <h2 class="text-[42px] leading-none">40 000€</h2>
+            <p class="text-[18px] leading-[1.3] mt-[8px]">
+              перераховано для допомоги Україні (ЗСУ, цивільне населення)
+            </p>
+          </div>
+
+          <div class="w-full max-w-[260px]">
+            <h2 class="text-[42px] leading-none">понад 100</h2>
+            <p class="text-[18px] leading-[1.3] mt-[8px]">
+              волонтерів залучили до допомоги
+            </p>
+          </div>
+
+          <div class="w-full max-w-[260px]">
+            <h2 class="text-[42px] leading-none">3 освітніх проєкти</h2>
+            <p class="text-[18px] leading-[1.3] mt-[8px]">
+              заснували у Барселоні
+            </p>
+          </div>
+
+          <div class="w-full max-w-[260px]">
+            <h2 class="text-[42px] leading-none">понад 2500</h2>
+            <p class="text-[18px] leading-[1.3] mt-[8px]">
+              продуктових наборів
+            </p>
+          </div>
+
+          <div class="w-full max-w-[260px]">
+            <h2 class="text-[42px] leading-none">майже 100</h2>
+            <p class="text-[18px] leading-[1.3] mt-[8px]">
+              людей відвідує курси
+            </p>
+          </div>
+
+          <div class="w-full max-w-[260px]">
+            <h2 class="text-[42px] leading-none">25 осіб</h2>
+            <p class="text-[18px] leading-[1.3] mt-[8px]">
+              навчаються на курсах для абітурієнтів
+            </p>
+          </div>
+        </section>
+        <section class="grid grid-cols-2 gap-x-[30px]">
+          <img class="runded-[15px]" src="img/video_player.png" alt="Video" />
+          <div class="grid grid-cols-2 grid-row-3 gap-y-[15px]">
+            <h3 class="col-span-2 font-bold text-[30px]">
+              Про наші плани на майбутнє розповідає засновниця Асоціації Ольга
+              Дзюбан
+            </h3>
+            <p class="col-span-2">
+              Асоціація втілює у життя культурні, освітні, гуманітарні проєкти,
+              залучаючи кошти меценатів та фондів, спираючись на підтримку
+              небайдужих людей, створюючи коло однодумців. Ми надихаємо на
+              створення нових сучасних проєктів, які спрямовані на популяризацію
+              та розвиток української культури та мистецтва. Звітуємо перед
+              членами та меценатами, залучаємо нових партнерів, маємо великі
+              плани. За сутністю асоціація «Джерело» е організацією
+              парасолькового типу.
+            </p>
+            <div class="col-span-2 flex gap-x-[15px]">
+              <button class="btn bg-yellow-default">Підтримати</button>
+              <button class="btn border-2 border-solid">Звiти</button>
+            </div>
+          </div>
+        </section>
+      </section>
+      <section class="flex flex-col gap-y-[60px] font-[Raleway]">
+        <section class="flex flex-col gap-y-[30px]">
+          <h2 class="text-center text-[42px]">Нашi проекти</h2>
+          <div class="grid grid-cols-4 grid-rows-1 gap-x-[10px]">
+            <div class="flex flex-col gap-y-[20px]">
+              <img src="/img/Frame 57.png" alt="photo1" class="object-cover" />
+              <img src="/img/Frame 68.png" alt="photo5" class="object-cover" />
+            </div>
+            <div class="flex flex-col gap-y-[20px]">
+              <div class="bg-[#FFE711] rounded-[30px] h-[168px]"></div>
+              <img
+                src="/img/Frame 66.png"
+                alt="photo6"
+                class="object-cover rounded-[30px]"
+              />
+            </div>
+            <div class="flex flex-col gap-y-[20px]">
+              <img src="/img/Frame 64.png" alt="photo3" class="object-cover" />
+              <div class="bg-[#1A7DF0] rounded-[30px] h-[168px]"></div>
+            </div>
+            <img
+              src="/img/Frame 65.png"
+              class="w-full object-cover"
+              alt="photo4"
+            />
+          </div>
+        </section>
+        <section class="flex flex-col gap-y-[30px]">
+          <h3 class="text-[32px]">Асоціація активно проводить такі заходи:</h3>
+          <div class="grid grid-cols-2 gap-x-[20px]">
+            <ul class="flex flex-col gap-y-[15px]">
+              <li class="dot-blue">
+                Фестиваль «Вишиванка як код нації» (Людмила Скитенко, «Академія
+                успіху»)
+              </li>
+              <li class="dot-blue">
+                Допомога учасникам (пораненим) подій на Майдані (Революція
+                гідності)
+              </li>
+              <li class="dot-blue">
+                Матеріальна та грошова допомога воїнам АТО та ЗСУ, пораненим у
+                війні, реабілітація в Барселоні
+              </li>
+              <li class="dot-blue">
+                Матеріальна допомога дітям-сиротам у дитячих будинках в Україні
+              </li>
+              <li class="dot-blue">Вечорниці</li>
+            </ul>
+            <ul class="flex flex-col gap-y-[15px]">
+              <li class="dot-blue">
+                Зустрічі з сучасними українськими письменниками та презентації
+                їх творів
+              </li>
+              <li class="dot-blue">
+                Фотовиставки та виставки картин українських художників
+              </li>
+              <li class="dot-blue">
+                Юридичні семінари за участю висококваліфікованих спеціалістів
+              </li>
+              <li class="dot-blue">
+                Концерти відомих українських співаків та танцювальних колективів
+              </li>
+              <li class="dot-blue">
+                участь у місцевих фестивалях міста Барселони (Merce, Festival
+                «Sopas del Mundo»)
+              </li>
+            </ul>
+          </div>
+        </section>
+      </section>
+      <section class="grid grid-cols-2 gap-x-[20px]">
+        <div
+          class="bg-[#1A7DF0] rounded-[30px] p-[56px] flex flex-col text-white font-[Raleway] gap-y-[30px]"
+        >
+          <h2 class="text-[42px]">Члени Асоціації можуть:</h2>
+          <ul class="flex flex-col gap-y-[15px]">
+            <li class="dot-yellow">Навчати дітей у школі «Нове покоління»</li>
+            <li class="dot-yellow">
+              Займатися на мовних курсах, користуватися бібліотекою
+            </li>
+            <li class="dot-yellow">Відвідувати освітні заходи</li>
+            <li class="dot-yellow">
+              Брати участь та організовувати культурні, мистецьки події
+            </li>
+            <li class="dot-yellow">
+              Отримувати юридичні консультації та допомогу, а також консультації
+              психолога
+            </li>
+          </ul>
+        </div>
+        <div
+          class="bg-[#FFE711] rounded-[30px] p-[56px] flex flex-col gap-y-[65px] font-[Raleway]"
+        >
+          <div class="text-[20px] leading-[1.45] flex flex-col gap-y-[32px]">
+            <p>
+              Щоб стати членом асоціації треба мати бажання, зв’язатись із нами,
+              пройти невеличку співбесіду, сплатити членські внески. Можна
+              заповнити форму прямо тут на сайті, ми зв’яжемось з вами.
+            </p>
+            <p>
+              Ласкаво просимо до нашої великої сім’ї, зараз в асоціації понад
+              1000 членів.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-y-[22px]">
+            <p class="font-bold">Членський внесок 15 євро на рік.</p>
+            <button class="btn bg-blue-default text-white w-full text-[24px]">
+              Хочу бути членом Асоціації «Джерело»
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="flex flex-col gap-y-[30px] font-[Raleway]">
+        <h2 class="text-[42px] text-center">Ключові партнери</h2>
+        <div
+          class="grid grid-cols-4 grid-rows-3 rounded-xl overflow-hidden text-center text-[24px]"
+        >
+          <div class="bg-[#FFE71180] flex items-center justify-center">
+            Генеральне Консульство України у Барселоні
+          </div>
+          <div class="bg-[#1A7DF0] flex items-center justify-center">
+            Женералітат Каталонії
+          </div>
+          <div class="flex items-center justify-center">
+            Міська рада Барселони
+          </div>
+          <div class="bg-[#FFE711] flex items-center justify-center">
+            Фонд "Banc dels Aliments"
+          </div>
+          <div class="flex items-center justify-center">Банк "La Caixa"</div>
+          <div class="bg-[#FFE711] flex items-center justify-center">
+            Міжнародна освітня мережа "Planeta Formación y Universidades"
+          </div>
+          <div class="bg-[#1A7DF080] flex items-center justify-center">
+            Каталонська комісія з допомоги біженцям
+          </div>
+          <div class="bg-[#1A7DF0] flex items-center justify-center">
+            Юридична компанія "AhlawPartners"
+          </div>
+          <div class="bg-[#FFE711] flex items-center justify-center">
+            Європейське молодіжне інформаційне та консультаційне агентство
+          </div>
+          <div class="flex items-center justify-center">ПЛАСТ в Іспанії</div>
+          <div class="bg-[#1A7DF0] flex items-center justify-center">
+            Українські асоціації в Іспанії
+          </div>
+          <div class="flex items-center justify-center">
+            Iспанські громадські організації
+          </div>
+        </div>
+        <div class="flex gap-x-[20px] justify-center">
+          <button class="btn border-2 border-solid text-[18px]">
+            Стати нашим партнером
+          </button>
+          <button class="btn border-2 border-solid text-[18px]">
+            Повний перелiк партнерiв
+          </button>
+        </div>
+      </section>
+      <section
+        class="flex flex-col gap-y-[30px] font-[Raleway] justify-center items-center"
+      >
+        <h2 class="text-[42px] text-center">Новини</h2>
+        <div class="flex flex-row gap-x-[20px]">
+          <div class="flex flex-row gap-x-[20px]">
+            <img src="img/Rectangle 35.png" />
+            <div class="flex flex-col gap-y-[10px]">
+              <h4 class="font-bold">Арт-шоу «Вишиванка, як код нації»</h4>
+              <p class="text-[12px]">04.04.2022</p>
+              <p>
+                «Вишиванка, як код нації» – святкове шоу української вишиванки,
+                яке пройщло з великим розмахом
+              </p>
+              <a class="text-[12px]" href="#">Детальнiше</a>
+            </div>
+          </div>
+          <div class="flex flex-row gap-x-[20px]">
+            <img src="img/Rectangle 36.png" />
+            <div class="flex flex-col gap-y-[10px]">
+              <h4 class="font-bold">
+                Благодійний концерт жертвам війни в Україні
+              </h4>
+              <p class="text-[12px]">04.04.2022</p>
+              <p>
+                28 березня 2022 року у церкві Santa Maria del Mar відбувся
+                Благодійний концерт жертвам війни
+              </p>
+              <a class="text-[12px]" href="#">Детальнiше</a>
+            </div>
+          </div>
+        </div>
+        <button class="btn border-2 border-solid text-[18px] mt-[60px]">
+          Дивитись ще
+        </button>
+      </section>
+      <section class="flex flex-col gap-y-[30px]">
+        <h2 class="text-[42px] font-[Raleway] text-center">Наша команда</h2>
+        <div class="flex flex-row gap-x-[40px]">
+          <div class="flex flex-col gap-y-[20px]">
+            <img src="img/Rectangle 28.png" alt="Photo1" />
+            <div>
+              <h4 class="font-bold">Lorem ipsum</h4>
+              <p>Lorem ipsum dolor sit amet, consectet</p>
+            </div>
+          </div>
+          <div class="flex flex-col gap-y-[20px]">
+            <img src="img/Rectangle 29.png" alt="Photo2" />
+            <div>
+              <h4 class="font-bold">Lorem ipsum</h4>
+              <p>Lorem ipsum dolor sit amet, consectet</p>
+            </div>
+          </div>
+          <div class="flex flex-col gap-y-[20px]">
+            <img src="img/Rectangle 30.png" alt="Photo3" />
+            <div>
+              <h4 class="font-bold">Lorem ipsum</h4>
+              <p>Lorem ipsum dolor sit amet, consectet</p>
+            </div>
+          </div>
+          <div class="flex flex-col gap-y-[20px]">
+            <img src="img/Rectangle 31.png" alt="Photo4" />
+            <div>
+              <h4 class="font-bold">Lorem ipsum</h4>
+              <p>Lorem ipsum dolor sit amet, consectet</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <section
+      class="bg-[#1A7DF0] px-[80px] py-[60px] text-white font-[Raleway] gap-y-[30px] flex flex-col justify-center items-center"
+    >
+      <h2 class="text-[42px] text-center">Контакти</h2>
+      <div class="grid grid-cols-2 gap-x-[20px]">
+        <div class="flex flex-col gap-y-[20px]">
+          <div class="flex flex-col gap-y-[10px]">
+            <p>
+              Слідкуйте за сторінкою Асоціації у фейсбуці. Ми пишемо про події,
+              які були і які плануємо, анонси, інформуємо про зміни у
+              законодавстві, запрошуємо на курси, розповідаємо про цікаве.
+            </p>
+            <div class="flex flex-row gap-x-[15px]">
+              <img
+                class="icon icon_gold"
+                src="svg/facebook.svg"
+                alt="facebook"
+              />
+              <img class="icon icon_gold" src="svg/insta.svg" alt="instagram" />
+              <img
+                class="icon icon_gold"
+                src="svg/telegram.svg"
+                alt="telegram"
+              />
+              <img class="icon icon_gold" src="svg/youtube.svg" alt="youtube" />
+            </div>
+          </div>
+          <div class="flex flex-col gap-y-[15px]">
+            <p>
+              Нас можна знайти за адресою Carrer de Béjar, 38 автобус D40, V5,
+              27 метро L5 Sants Estació або L3 Espanya
+            </p>
+            <p>Ласкаво просимо!</p>
+          </div>
+          <div class="flex flex-row gap-x-[25px]">
+            <div class="flex flex-row gap-x-[10px]">
+              <img
+                class="icon icon_white"
+                src="svg/location.svg"
+                alt="location"
+              />
+              <span>Carrer de Béjar, 38, Barcelona</span>
+            </div>
+            <div class="flex flex-row gap-x-[10px]">
+              <img class="icon icon_white" src="svg/phone.svg" alt="phone" />
+              <span>+34 641 35 22 51</span>
+            </div>
+          </div>
+        </div>
+        <div>
+          <img src="img/map.png" alt="map" />
+        </div>
+      </div>
+    </section>
+    <footer></footer>
+  </body>
+</html>

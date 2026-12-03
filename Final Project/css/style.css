@@ -1,0 +1,37 @@
+.icon {
+  width: 24px;
+  height: 24px;
+}
+.icon_gold {
+  filter: brightness(0) saturate(100%) invert(78%) sepia(50%) saturate(500%) hue-rotate(10deg);
+}
+.icon_white {
+  filter: brightness(0) invert(100%);
+}
+
+li {
+  list-style: none;
+  position: relative;
+}
+
+.dot-yellow::before,
+.dot-blue::before {
+  content: "";
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  margin-right: 12px;
+}
+
+.dot-yellow::before {
+  background-color: yellow;
+  box-shadow: 0 0 0 6px rgba(255, 255, 255, 0.25);
+}
+
+.dot-blue::before {
+  background-color: #1a7df0;
+  box-shadow: 0 0 0 6px rgba(26, 125, 240, 0.25);
+}
+
+/*# sourceMappingURL=style.css.map */

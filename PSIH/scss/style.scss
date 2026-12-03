@@ -1,0 +1,498 @@
+$border-color: #333;
+$border-radius: 12px;
+$padding-side: 20px;
+$accent-color: #2d5a5a; // The dark teal from your button
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container_background {
+  background-image: url(/images/jpg/photo\ to\ main\ offer.jpg);
+  background-size: cover;
+}
+
+.container_background_2 {
+  background-image: url(/images/jpg/Rectangle.jpg);
+  background-size: cover;
+  color: white;
+  display: flex;
+  column-gap: 135px;
+  align-items: center;
+  font-family: 'Oswald';
+  img {
+    width: 470px;
+    height: 330px;
+  }
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  padding: 20px 130px 190px;
+}
+
+.container_main {
+  display: flex;
+  flex-direction: column;
+  row-gap: 48px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 150px;
+}
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+ul {
+  display: flex;
+  flex-direction: row;
+  column-gap: 20px;
+  list-style: none;
+  font-family: 'Montserrat';
+  font-weight: bold;
+}
+
+h1 {
+  max-width: 400px;
+  color: white;
+}
+
+h3 {
+  font-family: 'Oswald';
+  color: #2d5e5e;
+  text-align: center;
+  font-weight: bold;
+}
+
+.container_element {
+  background-color: #fff7f7;
+  padding: 60px 180px 37px;
+  display: flex;
+  flex-direction: row;
+  column-gap: 50px;
+  align-items: center;
+}
+
+.element_text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  font-family: 'Montserrat';
+  line-height: 24px;
+  font-size: 16px;
+  row-gap: 25px;
+  img {
+    height: 56px;
+    width: 56px;
+  }
+}
+
+.main_text {
+  font-size: 24px;
+  color: white;
+  max-width: 255px;
+  font-family: 'Montserrat';
+}
+
+button {
+  width: 250px;
+  height: 48px;
+  color: white;
+  background-color: #2d5e5e;
+  border-radius: 10px;
+  border: none;
+  &:hover {
+    background-color: #1f3f3f;
+  }
+}
+
+.container_about {
+  display: flex;
+  flex-direction: column;
+  padding: 60px 100px;
+  max-width: min-content;
+  h2 {
+    padding-bottom: 50px;
+  }
+  .about {
+    &_text {
+      line-height: 24px;
+      padding-bottom: 35px;
+    }
+    &_button {
+      display: flex;
+      flex-direction: row;
+      column-gap: 30px;
+    }
+  }
+}
+
+.container_consultant {
+  background-color: #fff7f7;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 63px 20px 60px;
+}
+
+.form_consultant {
+  display: flex;
+  flex-direction: column; // Щоб ряд з полями і футер були один під одним
+  align-items: center;
+  padding-top: 46px;
+  width: 100%;
+}
+
+.consultant_main {
+  display: flex;
+  flex-direction: row; // Поля в ряд
+  column-gap: 30px;
+  margin-bottom: 30px;
+
+  // Адаптивність: на мобільних пристроях ставимо стовпчиком
+  @media (max-width: 850px) {
+    flex-direction: column;
+    row-gap: 20px;
+    width: 100%;
+  }
+}
+
+// Стилізація елементів вводу
+input,
+select,
+textarea {
+  width: 100%;
+  border: 1px solid #333; // Або $border-color
+  border-radius: 10px; // Або $border-radius
+  padding: 15px 20px;
+  font-size: 18px;
+  background-color: transparent;
+  outline: none;
+  color: #333;
+
+  &::placeholder {
+    color: #333;
+  }
+}
+
+select {
+  appearance: none;
+  background-image: url('data:image/svg+xml;...'); // Твоя стрілка
+  background-repeat: no-repeat;
+  background-position: right 20px center;
+  background-size: 20px;
+  cursor: pointer;
+}
+
+.consultant {
+  &_input {
+    display: flex;
+    flex-direction: column;
+    row-gap: 30px;
+    width: 400px;
+
+    @media (max-width: 850px) {
+      width: 100%;
+    }
+  }
+
+  &_textarea {
+    display: flex;
+    width: 400px;
+
+    @media (max-width: 850px) {
+      width: 100%;
+      height: 150px;
+    }
+
+    textarea {
+      height: 100%;
+      resize: none;
+    }
+  }
+}
+
+.form_footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+//--------------------Опис поля інфо---------------------//
+.container_info {
+  display: flex;
+  flex-direction: row;
+  padding: 60px 185px;
+  text-align: center;
+  column-gap: 85px;
+  background-image: url(/images/jpg/counter\ bg.jpg);
+  background-size: cover;
+  color: white;
+}
+
+.info {
+  &_time {
+    display: flex;
+    flex-direction: column;
+    row-gap: 18px;
+  }
+  &_price {
+    display: flex;
+    flex-direction: column;
+    row-gap: 18px;
+  }
+  &_count {
+    display: flex;
+    flex-direction: column;
+    row-gap: 18px;
+  }
+}
+//--------------------Опис Відгука--------------------//
+.container_vidguk {
+  display: flex;
+  padding: 56px 420px;
+  flex-direction: column;
+  row-gap: 53px;
+  justify-content: center;
+  text-align: center;
+}
+
+.vidguk_background {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  column-gap: 23px;
+}
+
+.vidguk {
+  &_card {
+    display: flex;
+    flex-direction: column;
+    background-color: #adddde;
+    width: 600px;
+    height: 260px;
+    row-gap: 40px;
+  }
+  &_profile {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    column-gap: 32px;
+    img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+  }
+  &_text {
+    font-size: 16px;
+    line-height: 24px;
+    text-align: center;
+  }
+}
+
+.vectore {
+  width: 17px;
+  height: 30px;
+}
+
+//----------------Опис поля  --------------//
+
+.background_article {
+  background-image: url(/images/jpg/counter_bg_1.jpg);
+  background-size: cover;
+  color: white;
+  padding: 60px 140px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  row-gap: 50px;
+}
+.container_article {
+  display: flex;
+  flex-direction: row;
+  column-gap: 84px;
+}
+
+.article {
+  &_card {
+    display: flex;
+    flex-direction: column;
+    row-gap: 24px;
+    img {
+      width: 334px;
+      height: 220px;
+    }
+  }
+}
+//----------- Queation--------------//
+.container_quetion {
+  background-color: #fff7f7;
+  display: flex;
+  flex-direction: column;
+  padding: 60px 195px;
+  h2 {
+    padding-bottom: 78px;
+    text-align: center;
+  }
+}
+
+.quetion {
+  display: flex;
+  row-gap: 20px;
+  flex-direction: column;
+
+  &_land {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &_text {
+    padding-left: 26px;
+  }
+
+  &_main {
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+    img {
+      width: 20px;
+      height: 20px;
+    }
+  }
+
+  &_second {
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+  }
+}
+.quetion_bold {
+  display: flex;
+  align-items: center;
+  column-gap: 6px;
+}
+.quetion_section {
+  display: flex;
+  align-items: center;
+  column-gap: 6px;
+}
+
+//-----------  ------------//
+.contact_background {
+  background-image: url('/images/jpg/contact.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 600px; /* Or use 50vh for half the screen height */
+  width: 100%;
+}
+
+.container_zamovleny {
+  background-color: #fff7f7;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 63px 20px 60px; // Added side padding for mobile safety
+
+  h2 {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 40px;
+    text-align: center;
+    text-transform: none; // Match your screenshot's casing
+  }
+}
+
+.zamovleny_form {
+  width: 100%;
+  max-width: 1000px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  .inputs_row {
+    display: flex;
+    flex-direction: row; // Keeps them in one line
+    gap: 15px;
+    width: 100%;
+
+    input {
+      flex: 1; // Makes both inputs equal width
+      border: 1px solid $border-color;
+      border-radius: $border-radius;
+      padding: 15px $padding-side;
+      font-size: 18px;
+      background-color: transparent;
+      outline: none;
+      color: #333;
+
+      &::placeholder {
+        color: #666;
+      }
+    }
+  }
+}
+
+.btn_submit {
+  flex: 1;
+  background-color: $accent-color;
+  color: white;
+  border: none;
+  border-radius: $border-radius;
+  font-size: 18px;
+  cursor: pointer;
+  transition: opacity 0.3s;
+
+  &:hover {
+    opacity: 0.9;
+  }
+}
+
+.privacy_policy {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 14px;
+  color: #666;
+
+  input[type='checkbox'] {
+    width: 16px;
+    height: 16px;
+    accent-color: $accent-color;
+  }
+}
+
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #2d5e5e;
+  height: 190px;
+}
+.footer {
+  &__container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    column-gap: 50px;
+  }
+
+  &__contacts {
+    color: white;
+    display: flex;
+    flex-direction: row;
+    column-gap: 20px;
+  }
+}
